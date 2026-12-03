@@ -1,0 +1,45 @@
+{
+  "status": true,
+  "data": [
+    {
+      "key": "shoon",
+      "name": "Shoon",
+      "version": "nara-mini-v1",
+      "downloadUrl": "https://github.com/thawdezin/ddbitepu_voice/releases/download/voice-models-v1/nara-mini-1-shoon.nara",
+      "sizeBytes": 173121142,
+      "attribution": "Uses Nara Mini v1 by Nara contributors, a Kokoro-based Burmese and English speech model. Licensed under Apache 2.0; see the accompanying LICENSE and NOTICE.",
+      "modelPageUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1/blob/main/LICENSE"
+    },
+    {
+      "key": "thazin",
+      "name": "Thazin",
+      "version": "nara-mini-v1",
+      "downloadUrl": "https://github.com/thawdezin/ddbitepu_voice/releases/download/voice-models-v1/nara-mini-1-thazin.nara",
+      "sizeBytes": 173128771,
+      "attribution": "Uses Nara Mini v1 by Nara contributors, a Kokoro-based Burmese and English speech model. Licensed under Apache 2.0; see the accompanying LICENSE and NOTICE.",
+      "modelPageUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1/blob/main/LICENSE"
+    },
+    {
+      "key": "ko-banyar",
+      "name": "Ko Banyar",
+      "version": "nara-mini-v1",
+      "downloadUrl": "https://github.com/thawdezin/ddbitepu_voice/releases/download/voice-models-v1/nara-mini-1-ko-banyar.nara",
+      "sizeBytes": 173125747,
+      "attribution": "Uses Nara Mini v1 by Nara contributors, a Kokoro-based Burmese and English speech model. Licensed under Apache 2.0; see the accompanying LICENSE and NOTICE.",
+      "modelPageUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1/blob/main/LICENSE"
+    },
+    {
+      "key": "htet-myat",
+      "name": "Htet Myat",
+      "version": "nara-mini-v1",
+      "downloadUrl": "https://github.com/thawdezin/ddbitepu_voice/releases/download/voice-models-v1/nara-mini-1-htet-myat.nara",
+      "sizeBytes": 173127303,
+      "attribution": "Uses Nara Mini v1 by Nara contributors, a Kokoro-based Burmese and English speech model. Licensed under Apache 2.0; see the accompanying LICENSE and NOTICE.",
+      "modelPageUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1/blob/main/LICENSE"
+    }
+  ]
+}
